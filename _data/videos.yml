@@ -30,7 +30,6 @@
       description: "Explaining the anatomy of AlexNet."
       tags: [deep learning, computer vision]
 
-
 - topic: "Topology"
   videos:
     - title: "Topological Data Analysis: An Introduction"
@@ -39,4 +38,3 @@
       event: "MFE-CER Meeting"
       description: "Explaining persistent homology, the Mapper, Reeb graphs, and Morse-Smale complexes."
       tags: [topology, persistent homology, Mapper, Reeb graph, Morse-Smale]
-
